@@ -7,7 +7,7 @@ from pydantic import BaseModel, Field
 
 BASE_DIR = Path(__file__).resolve().parent
 
-# Load .env from project root
+
 load_dotenv(BASE_DIR.parent.parent / ".env")
 
 my_api_key = os.getenv("GROQ_API_KEY")
@@ -275,8 +275,6 @@ def read_resume(file_path):
         return None
 
 
-
-# lets do it now
 resume_folder = Path("resumes")
 all_results=[]
 for file_path in resume_folder.iterdir():
